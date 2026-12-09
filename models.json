@@ -33,7 +33,7 @@
       "cacheRead": 0,
       "cacheWrite": 0
     },
-    "contextWindow": 0,
+    "contextWindow": 1048576,
     "maxTokens": 943718,
     "compat": {
       "supportsDeveloperRole": false,
